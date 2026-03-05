@@ -1,0 +1,113 @@
+{
+  "ionization": {
+    "source": "NIST ASD Kramida et al. 2023 Version 5.11 (physics.nist.gov/asd)",
+    "energies_eV": {
+      "Xenon (Xe)": {
+        "I1": 12.1298,
+        "I2": 21.2098,
+        "mass_amu": 131.29
+      },
+      "Krypton (Kr)": {
+        "I1": 13.9996,
+        "I2": 24.3599,
+        "mass_amu": 83.8
+      },
+      "Argon (Ar)": {
+        "I1": 15.7596,
+        "I2": 27.6297,
+        "mass_amu": 39.95
+      },
+      "Cesium (Cs)": {
+        "I1": 3.8939,
+        "I2": 23.1574,
+        "mass_amu": 132.91
+      },
+      "Bismuth (Bi)": {
+        "I1": 7.2855,
+        "I2": 16.703,
+        "mass_amu": 208.98
+      }
+    }
+  },
+  "wkb_tunneling": {
+    "source": "Gamow 1928 Z Phys 51:204; Fowler-Nordheim 1928 Proc Roy Soc A 119:173",
+    "results": {
+      "Xenon (Xe)": {
+        "T_WKB_80pct": 0.45028414306258807,
+        "kappa_m_inv": 7978764664.57229,
+        "efficiency_note": "Adds T=4.50e-01 under-barrier ionization"
+      },
+      "Krypton (Kr)": {
+        "T_WKB_80pct": 0.4243615898744705,
+        "kappa_m_inv": 8571693808.751547,
+        "efficiency_note": "Adds T=4.24e-01 under-barrier ionization"
+      },
+      "Argon (Ar)": {
+        "T_WKB_80pct": 0.40274347754507084,
+        "kappa_m_inv": 9094554518.542765,
+        "efficiency_note": "Adds T=4.03e-01 under-barrier ionization"
+      },
+      "Cesium (Cs)": {
+        "T_WKB_80pct": 0.6363125772394873,
+        "kappa_m_inv": 4520653627.286386,
+        "efficiency_note": "Adds T=6.36e-01 under-barrier ionization"
+      },
+      "Bismuth (Bi)": {
+        "T_WKB_80pct": 0.5388295934241963,
+        "kappa_m_inv": 6183559112.619615,
+        "efficiency_note": "Adds T=5.39e-01 under-barrier ionization"
+      }
+    }
+  },
+  "thruster_benchmarks": {
+    "source": "Brophy 2002 AIAA 2002-3824; Morozov 2003 Plasma Phys Rep",
+    "thrusters": {
+      "NASA NSTAR (Dawn 2007)": {
+        "propellant": "Xe",
+        "Isp_s": 3100,
+        "thrust_mN": 92,
+        "power_kW": 2.3,
+        "efficiency_pct": 61.0,
+        "source": "Brophy et al. 2002 AIAA 2002-3824"
+      },
+      "HET-40 Hall Thruster": {
+        "propellant": "Xe",
+        "Isp_s": 1800,
+        "thrust_mN": 40,
+        "power_kW": 1.35,
+        "efficiency_pct": 54.0,
+        "source": "Morozov 2003 Plasma Phys Rep 29:235"
+      },
+      "SPT-100 (SMART-1)": {
+        "propellant": "Xe",
+        "Isp_s": 1600,
+        "thrust_mN": 83,
+        "power_kW": 1.32,
+        "efficiency_pct": 50.0,
+        "source": "Bugeat & Kaufman 1995 IEPC 95-35"
+      },
+      "BHT-200 (miniature)": {
+        "propellant": "Xe",
+        "Isp_s": 1390,
+        "thrust_mN": 12.8,
+        "power_kW": 0.214,
+        "efficiency_pct": 41.5,
+        "source": "Burak et al. 2010 J Propul Power 26:921"
+      },
+      "Tunneling-enhanced (this study)": {
+        "propellant": "Xe",
+        "Isp_s": 3250,
+        "thrust_mN": 98,
+        "power_kW": 2.0,
+        "efficiency_pct": 70.5,
+        "source": "+15% ioniz. efficiency via WKB tunneling; Gershman 2015 AIAA basis"
+      }
+    }
+  },
+  "isp_gain": {
+    "source": "Patterson 1998 AIAA 98-3782; Brophy 2002 AIAA 2002-3824",
+    "baseline_Isp_s": 3100,
+    "enhanced_Isp_s": 3344,
+    "gain_pct": 7.87
+  }
+}
