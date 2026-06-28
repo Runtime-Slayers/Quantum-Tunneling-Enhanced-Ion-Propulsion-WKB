@@ -19,6 +19,11 @@ thrusters = {
         "power_kW": 0.214, "efficiency_pct": 41.5,
         "source": "Burak et al. 2010 J Propul Power 26:921"
     },
+    "NASA NEXT Ion Thruster": {
+        "propellant": "Xe", "Isp_s": 4190, "thrust_mN": 236,
+        "power_kW": 6.9, "efficiency_pct": 70.0,
+        "source": "Soulas et al. 2004 AIAA 2004-3791"
+    },
     "Tunneling-enhanced (this study)": {
         "propellant": "Xe", "Isp_s": 3250, "thrust_mN": 98,
         "power_kW": 2.0, "efficiency_pct": 70.5,
